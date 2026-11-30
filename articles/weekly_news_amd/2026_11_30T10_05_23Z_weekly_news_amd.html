@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AMD 新闻周报（过去一周 + 本周） · Inf Daily</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%B0%3C/text%3E%3C/svg%3E">
+</head><body>
+<header class="mast"><div class="wrap">
+<div class="mast-top"><span>Monday, November 30, 2026</span>
+<span class="hide-s">3575 reports · 59 topics</span></div>
+<div class="mast-title"><a href="../../index.html">Inf Daily</a></div>
+<div class="mast-sub">每日情报 · LLM research digest</div></div></header>
+<nav class="sections wrap"><a href="../../index.html#markets">Markets</a><a href="../../index.html#news">News</a><a href="../../index.html#activities">Activities &amp; Travel</a><a href="../../index.html#food">Food &amp; Places</a><a href="../../index.html#other">Research &amp; Other</a><a href="../../topics/index.html">All topics</a><a href="../../search.html">Search</a></nav>
+<main class="wrap"><div class="article"><div class="crumbs"><a href="../../index.html">Front page</a> › <a href="../../topics/weekly_news_amd.html">AMD News</a> › <a href="../../editions/2026-11-30.html">2026-11-30 02:05 PST</a></div><div class="prose"><h1 id="amd-新闻周报过去一周--本周">AMD 新闻周报（过去一周 + 本周）</h1>
+<blockquote>
+<p><strong>生成时间：</strong> 2026-11-30 10:05 UTC
+<strong>覆盖范围：</strong> 2026-11-23 ~ 2026-11-30（过去一周 + 本周）
+<strong>条目数量：</strong> 24 项（按热度/推荐度排序）
+<strong>关注类别：</strong> 新投资 / 新项目 / 新产品 / 股票预测
+<strong>说明：</strong> 所有条目均附来源链接。部分 Google News 跳转链接（<code>news.google.com/rss/...</code>）在抓取时遇到 429 限流，已尽量替换为可直接访问的原始 URL；无法直接打开的链接已在条目内标注。</p>
+</blockquote>
+<hr />
+<h2 id="一新产品--新项目ai-加速器与机架">一、新产品 / 新项目（AI 加速器与机架）</h2>
+<h3 id="1-amd-发布-instinct-mi450x加入-mi400-系列2026-11-12">1. AMD 发布 Instinct MI450X，加入 MI400 系列（2026-11-12）</h3>
+<p><strong>话题简介：</strong> AMD 在 Advancing AI 2026 上正式推出 MI400 系列，并于 11 月 12 日新增 Instinct MI450X，用于 Helios 机架。这是 AMD 与 Nvidia Vera Rubin NVL72 最接近的一次正面对决——双方都公布了具名芯片、具名机架和具名客户。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>MI400 系列采用第五代 CDNA 架构 + HBM4 内存 + ROCm 软件平台。</li>
+<li>当前组合：MI455X / MI450X（用于 Helios 机架）、MI430X（面向主权 AI 与 HPC）。</li>
+<li>MI455X 单卡 432 GB HBM4（12 堆栈），峰值理论带宽最高 23.3 TB/s。</li>
+<li>AMD 宣称 MI455X 比 Nvidia Vera Rubin GPU 多 50% 内存容量、6% 更高带宽；Helios 机架 HBM 带宽比 NVL72 高 20%（均为 AMD 单方数据，Nvidia 未公开反驳）。</li>
+<li>Helios 机架：72 颗 GPU，最高 1.4 exaFLOPS FP8、2.9 exaFLOPS FP4、31 TB HBM4。</li>
+<li>量产部署预计 2026 下半年；参考设计已与伙伴共享。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>https://shattered.io/amd-vs-nvidia-racks-helios-vs-vera-rubin-nvl72-72-gpus-each-2026/ （Shattered, Marcus Bell, 2026-11-29）</li>
+<li>AMD CDNA5 白皮书：https://amd.com/content/dam/amd/en/documents/products/technologies/cdna/amd-cdna5-whitepaper.pdf</li>
+</ul>
+<hr />
+<h3 id="2-amd-helios-vs-nvidia-nvl7272-gpu-机架正面对决2026-11-29">2. AMD Helios vs Nvidia NVL72：72 GPU 机架正面对决（2026-11-29）</h3>
+<p><strong>话题简介：</strong> AMD 与 Nvidia 现在都在数据中心规模销售&quot;72 颗 GPU 连成一台机器&quot;的机架产品。AMD 公布详细规格，Nvidia 公布量产与客户状态——这是 AI 数据中心首次出现双方都具名硅片、机架和客户的对决。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li><strong>AMD 优势（透明度）：</strong> 432 GB HBM4 / 12 堆栈布局，买家可据此规划；内存是 AMD 最强卖点（长上下文/Agent 推理越来越受内存而非算力约束）。</li>
+<li><strong>Nvidia 优势（出货）：</strong> Vera Rubin NVL72 已于 11 月 17 日量产出货，运行于 CoreWeave、Google Cloud、Microsoft Azure、Oracle Cloud Infrastructure、Nebius；SpaceXSI 机架即将上线。</li>
+<li><strong>价格：</strong> 双方均未公布旗舰机架价格（共同空白）。</li>
+<li><strong>基准测试：</strong> AMD 的 DeepSeek-R1 推理领先来自 AMD 自测的 Offline 场景（奖励批量吞吐，不证明交互式延迟）；Oplexa（11-25）分析指出这是厂商场景而非通用胜利。Nvidia 的 MLPerf 首秀覆盖训练/后训练/Agent 推理三类负载，但无可对比的单卡数字。</li>
+<li><strong>软件：</strong> ROCm vs CUDA 仍是决定更多订单的关键。AMD Windows 驱动（11-18）新增 ROCm 10.2 支持；Nvidia 称其技术支撑 TOP500 超算的 81%。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>https://shattered.io/amd-vs-nvidia-racks-helios-vs-vera-rubin-nvl72-72-gpus-each-2026/ （Shattered, 2026-11-29）</li>
+<li>Oplexa 分析：https://oplexa.com/blogs/amd-mi455x-vs-nvidia-vera-rubin-ai-inference-2026/</li>
+</ul>
+<hr />
+<h3 id="3-amd-详解-instinct-mi430x-gpu面向-hpc-与-ai-科学">3. AMD 详解 Instinct MI430X GPU（面向 HPC 与 AI 科学）</h3>
+<p><strong>话题简介：</strong> AMD 公布 MI430X 规格，定位主权 AI、科学 AI 与高性能计算。这是 AMD 与 Nvidia Rubin HPC 的差异化路线——AMD 在 MI430X 上加入专用 FP64 硬件，而 Nvidia 用张量核心模拟高精度数学。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>MI430X 搭载 432 GB HBM4 内存，带宽约 19.6 TB/s，解决 AI/仿真工作负载的内存瓶颈。</li>
+<li>面向主权 AI、科学 AI、HPC；预计 2027 年可用（细节待公布）。</li>
+<li>哲学差异：科学代码依赖高精度 FP64，而最新 AI GPU 把增益集中在低精度格式。Nvidia 用单一架构同时服务 AI 工厂与 HPC（张量核心模拟 FP64）；AMD 加专用 FP64 硬件；Intel 走第三条路。</li>
+<li>对国家级实验室、气象中心、金融计算机构而言，这是采购问题：模拟需验证结果容差，原生硬件避免该问题但占用 AI 客户不用的硅片面积。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>CASRAI（Google News 跳转，抓取时 429 限流）：https://news.google.com/rss/articles/CBMia0FVX3lxTE9vZWk0cXAzYzBPSUl1VG1DZThzWVoxU3Y1b1R0R3ZMN3k5bXVOMndySEs3VXBlNWpGUkNjdUw0YW9tUmtkajg2cWRmNEZ6SkkyQ1M5S1k2UDBjc2g3bEpTMmxxeVZpbGlvenlV?oc=5</li>
+<li>BigGo Finance（AI GPU 悖论）：https://finance.biggo.com/news/49f88678-d00a-417b-8f1f-35f62d963cec</li>
+<li>Shattered（HPC 章节）：https://shattered.io/amd-vs-nvidia-racks-helios-vs-vera-rubin-nvl72-72-gpus-each-2026/</li>
+</ul>
+<hr />
+<h3 id="4-amd-挑战-nvidia面向-2027-的新-ai-系统">4. AMD 挑战 Nvidia：面向 2027 的新 AI 系统</h3>
+<p><strong>话题简介：</strong> 多家媒体报道 AMD 正以新 AI 系统挑战 Nvidia，AI 芯片竞争在 2027 年加剧。AMD 从&quot;第二选择&quot;升级为现代 AI 数据中心的&quot;端到端 AI 平台&quot;核心。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>AMD 不再只是 GPU 替代品，而是被描述为&quot;definitive End-to-End AI Platform&quot;。</li>
+<li>超大规模云厂商扩展基础设施，AMD 从&quot;Second Player&quot;升级为核心角色。</li>
+<li>2027 年竞争焦点：Helios vs NVL72 机架、MI430X vs Rubin HPC、Radeon AI PRO vs RTX PRO Blackwell 工作站。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>Demokratis.co.id（Google News 跳转）：https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2SmRWNDRRMzZEWnpEZmZEdmo1U2s5M1QxeURrVFVtZDRjOXpqT1FQTUU5elVDSFdqVENRelBaaTc1a2RzMHhHRE1kUDVpQ2dpV0lqaVRQbnkxcjFod0RDNGVQaGs?oc=5</li>
+<li>Limapagi（Google News 跳转）：https://news.google.com/rss/articles/CBMia0FVX3lxTE9LWnhMMlI2QUVPNGRmZ20tNlZMQk11eXlBNWhzZ0VNRko0cWZrV1l5ZXBKTFZUTFEwTWNhUWNuVU1yWXNFb0pSRF9MbVhQT1Z0ZkJQdkNFVzAyTUtIR09mZUlJZkRzVmJNcDk4?oc=5</li>
+<li>Yahoo Finance / Simply Wall St：https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-ai-130859777.html</li>
+</ul>
+<hr />
+<h3 id="5-gpu-vs-cpu为什么-1076b-gpu-季度仍需要-cpu">5. GPU vs CPU：为什么 $107.6B GPU 季度仍需要 CPU</h3>
+<p><strong>话题简介：</strong> 在 GPU 季度营收高达 $107.6B（Nvidia Q3 FY27）的背景下，AMD EPYC CPU 仍是 AI 数据中心不可或缺的配套。AMD 的 EPYC 与 Nvidia Vera CPU 形成直接竞争。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>AMD EPYC 9996 是 Vera CPU 的对手；机架对比必须计入主机硅片，不能只看加速器。</li>
+<li>AMD 称 EPYC 在 AI 数据中心中承担关键角色，与 Instinct GPU 协同。</li>
+<li>Lisa Su 在 Q3 财报电话会上表示 Data Center 业务将贡献最多增长，由 Helios 部署扩展和 EPYC 市场份额提升驱动。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>shattered.io（Google News 跳转）：https://news.google.com/rss/articles/CBMimwFBVV95cUxQTE8wVmxBcU50NzBPSXlFdGpsY240QTU1dG5JdnU0aHUwM09Zc1dWbEZfeS03eXdJenk2Nm12djZXODhxd3RfNXV1OXBtRy05QVRLdHE3YV9SQnhITkEzRWx3R3ZGM3lDRmF4ZXRtb01WendUcjAzVy1XckJKeGNoS3VDMENKWWNsRTF1dzliSTd4TTFtTGVYT2ctcw?oc=5</li>
+<li>Shattered（Vera CPU vs EPYC 9996）：https://shattered.io/nvidia-vera-cpu-vs-amd-epyc-9996-vs-intel-xeon-6-spec-price-2026/</li>
+</ul>
+<hr />
+<h3 id="6-rx-9070-xt-vs-rtx-5070-ti599-vs-749各-16gb">6. RX 9070 XT vs RTX 5070 Ti：$599 vs $749，各 16GB</h3>
+<p><strong>话题简介：</strong> AMD 消费级 GPU RX 9070 XT 与 Nvidia RTX 5070 Ti 在 $599/$749 价位、各 16GB 显存上正面对决。这是 AMD 在游戏/工作站市场的价格竞争策略。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>RX 9070 XT 定价 $599，RTX 5070 Ti 定价 $749——AMD 有 $150 价格优势。</li>
+<li>两者均为 16GB 显存，面向中高端游戏与本地 AI 推理。</li>
+<li>AMD 在游戏业务面临压力（Q3 Gaming 营收同比下滑 40%），但消费级 GPU 仍是其重要收入来源。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>shattered.io（Google News 跳转）：https://news.google.com/rss/articles/CBMiigFBVV95cUxPX1J5Z3JBZWFJa09uTVlfOHUwVTB4ekpGWjNsanVBVzAzZnZpcHZLMjA4SG15SjVZT1dKeGx5OHc2bFg3Tktqc0p6TjdyVEVwYzNIWjFzUXJxaFYtTm5JeU5STTgzQzRLSE83S0NrY2RMLXpmRDhtUU9FS21vYm4yWDZ3c1RWbzBRdkE?oc=5</li>
+</ul>
+<hr />
+<h3 id="7-radeon-ai-pro-r9700-vs-rtx-pro-blackwell工作站级对决">7. Radeon AI PRO R9700 vs RTX PRO Blackwell：工作站级对决</h3>
+<p><strong>话题简介：</strong> AMD 当前工作站产品线以 Radeon AI PRO R9700（32 GB VRAM）为核心，与 Nvidia RTX PRO Blackwell 家族竞争。AMD 称 Radeon AI PRO 营收环比显著增长。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>R9700：32 GB VRAM，面向本地 LLM 推理与微调。</li>
+<li>AMD 11 月 3 日财务材料称 Radeon AI PRO 营收环比显著增长，本地模型运行/微调负载持续预期增长。</li>
+<li>Nvidia RTX PRO 6000 Blackwell Server Edition 是更大显存选项；AMD 官方未确认更大 Radeon AI PRO 卡。</li>
+<li>双卡 R9700S 可拆分工作负载；量化模型可适配 32 GB。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>Shattered（工作站章节）：https://shattered.io/amd-vs-nvidia-racks-helios-vs-vera-rubin-nvl72-72-gpus-each-2026/</li>
+<li>Shattered（R9700 vs RTX PRO 4500）：https://shattered.io/radeon-ai-pro-r9700-vs-rtx-pro-4500-blackwell-32gb-each-1299-msrp-2026/</li>
+</ul>
+<hr />
+<h2 id="二股票预测--分析师评级">二、股票预测 / 分析师评级</h2>
+<h3 id="8-amd-获-erste-group-降级buy--hold估值担忧">8. AMD 获 Erste Group 降级（Buy → Hold），估值担忧</h3>
+<p><strong>话题简介：</strong> Erste Group 分析师 Hans Engel 于周五将 AMD 从&quot;买入&quot;降级为&quot;持有&quot;，理由是估值过高、全球 AI 板块不确定性加剧、近期股价上涨潜力有限。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>Engel 指出 AMD 市盈率显著高于行业平均（约 87x vs 行业 33.4x / 同行 66.3x）。</li>
+<li>&quot;鉴于当前全球 AI 板块的高度不确定性，股价上涨潜力目前较低&quot;——Erste Group 分析师笔记。</li>
+<li>降级时 AMD 股价在周五盘前上涨超 4%（市场未跟随降级）。</li>
+<li>AMD Q3 营收 $13.4B（同比 +45%，超预期 $13.1B）；EPS $2.09（超预期 $1.94）；Data Center 营收 $8.5B（同比 +97%），占总营收 64%。</li>
+<li>Q4 指引：营收约 $17B（±3%），非 GAAP 毛利率约 55%。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>Yahoo Finance（Harshita Tyagi, 2026-11-27）：https://finance.yahoo.com/markets/stocks/articles/amd-stock-gets-downgrade-erste-113740815.html</li>
+<li>Investing.com（Google News 跳转）：https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWHZWN0ZkSDdOMVdPdUhsclNwcjBPeGNfejNQYjVDNWJFWjNEMUNIWmllM0lCdm9ab1NUb05NRGVDbTFkdWVDTFduQzZLVzVnWnFnRjN3QVlUM19DWjFtdUw5YXVlbnpGUGx6dVl2VDM3V1JiX2VTV3ZhYnFoWWhtMXJ4UUpmTXlaVjlZTzM3WjVOVU5EVElSRzVHMVRPWUlNSUVCeUdvUWVVMjRSSWlMTXNFR1ZZM21JY3RwR3pMLVBpUQ?oc=5</li>
+<li>Quantisnow（Google News 跳转）：https://news.google.com/rss/articles/CBMilgFBVV95cUxNZGNRWlQwbHZuYTYzbWxBRlkzR0FPSk9URGdqSHp6ZXdXZV9Pb0hkME5IcUpjN2d4YmFJZDgtcWlkOU1CYTNLZk1zTERKWXRyenFWTjhlaTJRckxMdkFmS2FFUXNwVXpHREVWOHNEUjVpNW9UNnF6V3lmSm9xUmJ0T09ub19VLWVHVlVRbm0zSjdRV193VEE?oc=5</li>
+</ul>
+<hr />
+<h3 id="9-amd-尽管-erste-group-降级仍上涨-4marvell-6intel-5">9. AMD 尽管 Erste Group 降级仍上涨 4%；Marvell +6%、Intel +5%</h3>
+<p><strong>话题简介：</strong> 市场未跟随 Erste Group 的降级，AMD 股价在周五盘前上涨超 4%。同日 Marvell 涨 6%、Intel 涨 5%，半导体板块整体走强。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>AMD 降级后逆势上涨，显示市场对 AI 数据中心需求的信心强于单一分析师观点。</li>
+<li>半导体板块联动：Marvell +6%、Intel +5%，反映 AI 芯片需求整体乐观。</li>
+<li>AMD 52 周区间 $188.22 ~ $658.52，Beta 2.542，波动性大。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>24/7 Wall St（Google News 跳转）：https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUTZqbXgxYXAtN1NPM3AyaGV2Z01KeWxfSkVxdU0tdUhlOWNjU04ydzM3c1FpLW1xZEdFbGhGU2VvckFPcjhUbGV0WTBuRFBnY1Vldm5rWF9XOFp0WnAtYlExYW5MWEtOWnhVUGpTM05yWTVHN01fczNYbnZEak9xVkJ4cmI3eEM1TndVSlNERjhpZ0NsWlh2QWJ1azVNWmd5cnZYemR0ZWYxZmVBbFJyaXJGUkhmTFdlelVtRlk2SUo1RGFlc3lnWA?oc=5</li>
+<li>Yahoo Finance（Google News 跳转）：https://news.google.com/rss/articles/CBMilAFBVV95cUxPMDFlUVRNSjVRYnAzVWNTSmtqeGlFQzBUTkloV29pMTlzb3BBVHRDTnhIeTZDTGl3eE5DWWxXOHlOOVBZNFA0UlBxbzQzR1FVNWpQbXZON1ozVGNEVlcxSFcyVmNSaWpkSTBxdjZYY0R5YnVpVk53MmZwWEZxU2pKQk03cEV5aVBENWNrbkdrN3l2TUZU?oc=5</li>
+</ul>
+<hr />
+<h3 id="10-多头预期-amd-明年营收增长-80725-在望">10. 多头预期 AMD 明年营收增长 80%，$725 在望</h3>
+<p><strong>话题简介：</strong> 24/7 Wall St 分析指出，AMD CEO Lisa Su 在 11 月 3 日财报电话会上将 2027 年营收增长预期上调至 80% 以上（是去年分析师日长期财务模型的两倍多）。华尔街平均目标价 $657.74（约 45% 上行空间），多头看 $725。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li><strong>Lisa Su 原话：</strong> &quot;Based on our current visibility, we now expect revenue to grow more than 80% in 2027, which is more than twice the long-term financial model we outlined at our Financial Analyst Day last November.&quot;</li>
+<li><strong>分析师共识：</strong> 39 Buy + 5 Strong Buy + 11 Hold，无 Sell；平均目标价 $657.74（约 45% 上行）。</li>
+<li><strong>2027 营收预期：</strong> $95.9B（vs 2026 年 $52.2B，约 84% 增长）；EPS 预期 +118% 至 $17.6383。</li>
+<li><strong>估值：</strong> 当前价约 26x 2027 EPS；$725 对应约 41x（对营收翻倍的公司更易合理化）。</li>
+<li><strong>上行驱动：</strong> 90 天前 2027 EPS 预期 $15.3555 → 现 $17.6383（35 次上调 vs 3 次下调）；连续 4 个季度超预期；Q4 指引 ~$17B（约 66% 增长）。</li>
+<li><strong>Venice（EPYC）：</strong> &quot;Early demand is the strongest we have seen for any new EPYC generation&quot;，伙伴承诺 240+ 平台。</li>
+<li><strong>吉瓦级订单：</strong> Meta 计划最多 6 GW Instinct 容量；Anthropic 计划最多 2 GW MI450。</li>
+<li><strong>运营杠杆：</strong> CFO Jean Hu：&quot;We should expect OpEx to grow less than half of the top-line revenue growth rate.&quot;</li>
+<li><strong>风险：</strong> 出口管制、内存成本上升、Gaming 营收下滑 40%、大额非现金权证费用导致 GAAP 结果波动。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>24/7 Wall St（Alex Sirois, 2026-11-24）：https://247wallst.com/investing/2026/11/24/bulls-expect-amd-revenues-to-grow-80-next-year-on-hyper-accelerated-data-center-growth-725-in-sight/</li>
+</ul>
+<hr />
+<h3 id="11-amd-ai-数据中心胜利后被低估还是已定价">11. AMD AI 数据中心胜利后：被低估还是已定价？</h3>
+<p><strong>话题简介：</strong> Simply Wall St 叙事模型给出 AMD 公允价值 $907.32（vs 最近收盘价 $406.03），标记为&quot;55% 被低估&quot;。但市盈率 87.1x vs 行业平均 33.4x，两种视角截然不同。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li><strong>叙事模型：</strong> 公允价值 $907.32，219 位投资者认为 55% 被低估。AMD 从&quot;被迫选择&quot;溢出升级为&quot;端到端 AI 平台&quot;。</li>
+<li><strong>市盈率视角：</strong> AMD P/E 87.1x vs 合理比率 54x、美国半导体行业平均 33.4x、同行 66.3x——差距暗示预期偏高，容错空间小。</li>
+<li><strong>近期走势：</strong> 30 天 -29.81%、90 天 -12.79%；但 YTD +81.69%、1 年 TSR +86.65%。</li>
+<li><strong>风险：</strong> AI 支出放缓或竞争对手夺份额，可能挑战看涨营收/毛利率假设。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>Yahoo Finance / Simply Wall St（Bailey Pemberton, 2026-11-27）：https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-ai-130859777.html</li>
+</ul>
+<hr />
+<h3 id="12-amd-股价预测-20262030litefinance">12. AMD 股价预测 2026–2030（LiteFinance）</h3>
+<p><strong>话题简介：</strong> LiteFinance 发布 AMD 股价长期预测（2026–2030），作为多周期参考。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>覆盖 2026、2027、2028–2030 年及更远的股价预测。</li>
+<li>与 Nvidia、Intel 同期预测并列发布，便于横向比较。</li>
+<li>注意：此类长期预测为模型外推，非分析师评级，仅供参考。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>LiteFinance（Google News 跳转）：https://news.google.com/rss/articles/CBMihAFBVV95cUxNOHJoMzFPekd2UWJ5dWt1TVl5RU9DQkRZdm9FZnlvdWxnVVVHVzJNbWx6eUwtcnROSXl2MHZCdDVuUXdjbDlqZmF6SGpGc2Exck9keE5wTHAxSkN0SzVEdFBMekdFaEFyM050bGdFaGtMQ19BZ0FCT0E3VkJDYUZjLWF0UUU?oc=5</li>
+</ul>
+<hr />
+<h3 id="13-amd-2026-股价预测与目标价marketbeat">13. AMD 2026 股价预测与目标价（MarketBeat）</h3>
+<p><strong>话题简介：</strong> MarketBeat 汇总 AMD 2026 年分析师目标价与评级分布，提供买入/卖出共识。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>汇总多家投行对 AMD 的目标价与评级。</li>
+<li>当前共识偏多（39 Buy + 5 Strong Buy vs 11 Hold），但 Erste Group 降级显示分歧存在。</li>
+<li>适合投资者横向比较不同机构观点。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>MarketBeat（Google News 跳转）：https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zbXg0ZjdfcW9QdlFtM3pEN0U3Wlh1d2U3c29WNmN3eHI1M0hTcHdrY3k1UFgybGRoeVlaa183Z3VCQnBqa0E4WWxwdTlWaVY3d3Nwd2tuUnFGN2l4NDZBdl92MnM?oc=5</li>
+</ul>
+<hr />
+<h3 id="14-amd-股票评级被-erste-group-下调investingcom">14. AMD 股票评级被 Erste Group 下调（Investing.com）</h3>
+<p><strong>话题简介：</strong> Investing.com 报道 Erste Group 因估值担忧下调 AMD 评级，与 Yahoo Finance 报道一致。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>分析师 Hans Engel 将 AMD 从 Buy 降至 Hold。</li>
+<li>理由：P/E 显著高于行业平均、全球 AI 板块不确定性、近期上涨潜力有限。</li>
+<li>降级时 AMD 股价约 87x earnings（Fiscal.ai 数据）。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>Investing.com（Google News 跳转）：https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWHZWN0ZkSDdOMVdPdUhsclNwcjBPeGNfejNQYjVDNWJFWjNEMUNIWmllM0lCdm9ab1NUb05NRGVDbTFkdWVDTFduQzZLVzVnWnFnRjN3QVlUM19DWjFtdUw5YXVlbnpGUGx6dVl2VDM3V1JiX2VTV3ZhYnFoWWhtMXJ4UUpmTXlaVjlZTzM3WjVOVU5EVElSRzVHMVRPWUlNSUVCeUdvUWVVMjRSSWlMTXNFR1ZZM21JY3RwR3pMLVBpUQ?oc=5</li>
+</ul>
+<hr />
+<h3 id="15-amd-股价预测应该买入吗stockinvestus">15. AMD 股价预测：应该买入吗？（StockInvest.us）</h3>
+<p><strong>话题简介：</strong> StockInvest.us 发布 AMD 股价预测与买入建议，面向散户投资者。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>提供 AMD 短期/中期股价预测。</li>
+<li>结合当前估值（87x P/E）与 AI 数据中心需求给出买入/观望建议。</li>
+<li>注意：此类网站预测非持牌分析师意见，仅供参考。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>StockInvest.us（Google News 跳转）：https://news.google.com/rss/articles/CBMiR0FVX3lxTFBxN1pnQ09QbVA4YkJkekRkWFF0Zk10QVJtYXpSY0xqV3lJMnVxVzM4Z0RWRUI4YlI1b0UxckNOaW1wS3J1cWlF?oc=5</li>
+</ul>
+<hr />
+<h2 id="三新投资--大订单--合作伙伴">三、新投资 / 大订单 / 合作伙伴</h2>
+<h3 id="16-meta-计划最多-6-gw-instinct-容量anthropic-计划最多-2-gw-mi450">16. Meta 计划最多 6 GW Instinct 容量；Anthropic 计划最多 2 GW MI450</h3>
+<p><strong>话题简介：</strong> AMD 获得吉瓦级 AI 数据中心订单——Meta 计划部署最多 6 GW 的 Instinct GPU 容量，Anthropic 计划最多 2 GW 的 MI450。这是 AMD 从&quot;第二选择&quot;升级为 AI 数据中心核心供应商的关键证据。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>Meta：最多 6 GW Instinct 容量（吉瓦级，相当于数座大型数据中心的电力需求）。</li>
+<li>Anthropic：最多 2 GW MI450 部署。</li>
+<li>这些订单支撑 AMD Data Center 营收同比 +97% 至 $8.5B（Q3 2026）。</li>
+<li>Lisa Su 确认需求超过可用供应，正与供应商合作增加产能。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>24/7 Wall St（Alex Sirois, 2026-11-24）：https://247wallst.com/investing/2026/11/24/bulls-expect-amd-revenues-to-grow-80-next-year-on-hyper-accelerated-data-center-growth-725-in-sight/</li>
+<li>Yahoo Finance / Simply Wall St（2026-11-27）：https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-ai-130859777.html</li>
+</ul>
+<hr />
+<h3 id="17-amd-q3-2026-财报营收-134b45data-center-85b97">17. AMD Q3 2026 财报：营收 $13.4B（+45%），Data Center $8.5B（+97%）</h3>
+<p><strong>话题简介：</strong> AMD 公布 Q3 2026 财报，营收 $13.4B 超预期 $13.1B，EPS $2.09 超预期 $1.94。Data Center 营收 $8.5B（同比 +97%），占总营收 64%。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li><strong>营收：</strong> $13.4B（同比 +45%，超预期 $13.1B）。</li>
+<li><strong>EPS：</strong> $2.09（超预期 $1.94，连续第 4 个季度超预期）。</li>
+<li><strong>Data Center：</strong> $8.5B（同比 +97%），占总营收 64%。</li>
+<li><strong>Gaming：</strong> 同比下滑 40%（压力点）。</li>
+<li><strong>Q4 指引：</strong> 营收约 $17B（±3%，约 66% 增长），非 GAAP 毛利率约 55%。</li>
+<li><strong>2027 展望：</strong> Lisa Su 预期营收增长 80%+（是去年分析师日长期模型的两倍多）。</li>
+<li><strong>客户：</strong> Instinct MI450 GPU、Helios 机架、EPYC CPU 已在 Anthropic、Meta、Microsoft、OpenAI、Oracle 部署。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>Yahoo Finance / Erste Group 降级文章（2026-11-27）：https://finance.yahoo.com/markets/stocks/articles/amd-stock-gets-downgrade-erste-113740815.html</li>
+<li>24/7 Wall St（2026-11-24）：https://247wallst.com/investing/2026/11/24/bulls-expect-amd-revenues-to-grow-80-next-year-on-hyper-accelerated-data-center-growth-725-in-sight/</li>
+</ul>
+<hr />
+<h3 id="18-amd-300b-雄心吉瓦级订单对竞争对手施压">18. AMD 300B 雄心：吉瓦级订单对竞争对手施压</h3>
+<p><strong>话题简介：</strong> AMD 的 $300B 营收雄心（2027 年目标）正在对 Nvidia、Intel 等竞争对手施压。Meta 6 GW + Anthropic 2 GW 的吉瓦级订单是核心驱动力。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>AMD 2027 年营收预期 $95.9B（vs 2026 年 $52.2B），若达成将接近 $300B 长期目标的一部分。</li>
+<li>吉瓦级订单（Meta 6 GW + Anthropic 2 GW）是 AMD 从&quot;第二选择&quot;升级的关键。</li>
+<li>对 Nvidia：Helios vs NVL72 正面对决，AMD 内存优势（432 GB HBM4）是差异化卖点。</li>
+<li>对 Intel：AMD EPYC 在服务器 CPU 市场持续夺份额。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>24/7 Wall St（2026-07-09，背景文章）：https://247wallst.com/investing/2026/07/09/amds-300-billion-ambition-is-putting-pressure-on-rivals/</li>
+<li>24/7 Wall St（2026-11-24）：https://247wallst.com/investing/2026/11/24/bulls-expect-amd-revenues-to-grow-80-next-year-on-hyper-accelerated-data-center-growth-725-in-sight/</li>
+</ul>
+<hr />
+<h3 id="19-oracle-为-openai-数据中心融资amd-生态背景">19. Oracle 为 OpenAI 数据中心融资（AMD 生态背景）</h3>
+<p><strong>话题简介：</strong> Oracle 宣布 OpenAI 基础设施合同已完全融资，这是 AI 数据中心建设潮的一部分。AMD 作为 Oracle Cloud Infrastructure 的 GPU 供应商（Helios 机架客户之一），间接受益于这一趋势。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>Oracle 称 OpenAI 基础设施合同已完全融资（ERP Today, Techzine Global 报道）。</li>
+<li>Oracle Cloud Infrastructure 是 AMD Helios 机架的客户之一（与 Anthropic、Meta、Microsoft、OpenAI 并列）。</li>
+<li>AI 数据中心建设潮推动 AMD Data Center 营收 +97%。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>Techzine Global（Google News 跳转）：https://news.google.com/rss/articles/CBMinwFBVV95cUxQMjhNaDRFeGlRYnNrTm5WbnduN3lydTZxS0VIMm93QVMyU01fRGNPVXFIMnFNU0NjVkdqbGZrc0pJRFlpRzZHX3VjdFUybHFpSzRXZ1EtUl9yV0pndGcyaXdoVDhFUHd4WWtka2pXOFF2RERXSXNJaVdmYUI4bDMwLTM5UW9hNlFhR0tGNlY3WUpGbHZOZUpoUTZhZnZ4SHM?oc=5</li>
+<li>ERP Today（Google News 跳转）：https://news.google.com/rss/articles/CBMigwFBVV95cUxQWm5RVDFPMXpkcVNoNnpOa09QTHF1aExlQzhqZERfUk03d0Rab3Z4TFJ4di1QVG9oOTJLTFNydHZ1dUVfc1lVS0g4SENpWUFQeHZuVkk2NGF0NkE1X3ZWa0JzdUVrY3hQSkE4N3QxSzU5LTJPWEVRc3JjS2o3ZDFNUVJWZw?oc=5</li>
+<li>Shattered（Helios 客户列表）：https://shattered.io/amd-vs-nvidia-racks-helios-vs-vera-rubin-nvl72-72-gpus-each-2026/</li>
+</ul>
+<hr />
+<h3 id="20-ai-安全并购加速科技巨头争夺控制权amd-生态背景">20. AI 安全并购加速：科技巨头争夺控制权（AMD 生态背景）</h3>
+<p><strong>话题简介：</strong> AI 安全领域并购加速，科技巨头争夺控制权。AMD 作为 AI 基础设施供应商，受益于 AI 安全投资潮。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>AI 安全 M&amp;A 加速，科技巨头竞相布局。</li>
+<li>AMD 的 Instinct GPU 与 EPYC CPU 是 AI 安全基础设施的底层硬件。</li>
+<li>行业趋势：AI 安全成为新投资热点，推动 AI 芯片需求。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>varindia（Google News 跳转）：https://news.google.com/rss/articles/CBMikwFBVV95cUxNMklGa2ZFRVFCeHJUMGtITjJUckNHdXphR3d4dzRyN000YUlXOEZJS3NfQzJjNGF1RHNPU0FnVGZvS2FEM3UzSG5nX1NtamdtTk1NNThocXFER0FTSWVrTVk4eGh4YVVuclBtREF5SUJpZUtac2w0d1RWYzlka0F3MWVJWTJTM1UtUGtIVG13R0dmZG8?oc=5</li>
+</ul>
+<hr />
+<h2 id="四行业--竞争背景">四、行业 / 竞争背景</h2>
+<h3 id="21-ai-芯片短缺tsmc-2nm-占-q3-营收-8">21. AI 芯片短缺：TSMC 2nm 占 Q3 营收 8%</h3>
+<p><strong>话题简介：</strong> AI 芯片短缺持续，TSMC 2nm 工艺占 Q3 营收 8%。AMD MI400 系列与 Nvidia Vera Rubin 均依赖 TSMC 先进制程，供应紧张是行业共同挑战。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>TSMC 2nm 工艺占 Q3 营收 8%，反映 AI 芯片需求强劲。</li>
+<li>AMD MI400 系列（MI455X/MI450X/MI430X）与 Nvidia Vera Rubin 均使用 TSMC 先进制程。</li>
+<li>Lisa Su 确认需求超过可用供应，正与供应商合作增加产能。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>shattered.io（Google News 跳转）：https://news.google.com/rss/articles/CBMihAFBVV95cUxOdVY3VkJrY1d2VFhES2NoWkRSTEFUMTZzYkRMSjF0Ml9Ga2JIaHl6akJrXzZLa3ltUG8zbE1BSmEyazd2UmtQN0IyZlhsOXM5OGxXTUM5c2ExRHYwZjlneVlMdU1GeTdGdWJRM0lTRS16RmhwUHpkdUVRNm1LZmx3XzhMT0w?oc=5</li>
+</ul>
+<hr />
+<h3 id="22-ai-硅片市场-2035-年达-36114btsmc-驱动">22. AI 硅片市场 2035 年达 $361.14B（TSMC 驱动）</h3>
+<p><strong>话题简介：</strong> 行业报告预测 AI 硅片市场到 2035 年达 $361.14B，TSMC 是核心驱动力。AMD 作为 AI 芯片主要供应商，将受益于这一长期趋势。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>AI 硅片市场 2035 年预测 $361.14B（openPR.com 报道）。</li>
+<li>TSMC 先进制程（2nm/3nm）是核心瓶颈与驱动力。</li>
+<li>AMD、Nvidia、Intel 三大供应商竞争 AI 芯片市场份额。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>openPR.com（Google News 跳转）：https://news.google.com/rss/articles/CBMingFBVV95cUxQT3ktUFloaVpYelFvbHZLd3JjS2ZpRGtBbDNKRmJjRGk1MXFlQnZLUzdaQ1I2U1JwNW9aUllNN3ZCQ3lKQmltVFpsSVpraXdqTllPMF8tLTVDdGFhZk1CNkVkQmhOVERwUHNEekFDdUhhNXhqVC1BS0dDeG1Ua1Z6WkNrenlGYXJOUGk2VE5HRXRlU2otSGlYcXZQV2drZw?oc=5</li>
+</ul>
+<hr />
+<h3 id="23-jensen-huang-缺席-11-天竞争对手表现也不佳amd-背景">23. Jensen Huang 缺席 11 天：竞争对手表现也不佳（AMD 背景）</h3>
+<p><strong>话题简介：</strong> Nvidia CEO Jensen Huang 缺席 11 天期间，竞争对手（包括 AMD）表现也不佳。这反映了 AI 芯片行业整体波动性，而非 AMD 单独问题。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>Jensen Huang 缺席 11 天（2026-11 中旬），Nvidia 股价波动。</li>
+<li>同期 AMD、Intel 等竞争对手也面临压力（Gasgoo 报道）。</li>
+<li>行业背景：AI 芯片需求强劲但估值高企，出口管制与内存成本是共同风险。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>Gasgoo（Google News 跳转）：https://news.google.com/rss/articles/CBMiugFBVV95cUxNbTZmYmd4TnlhWUptaEYyNXBjWUsyWmZRbE44Z3c4Tk1uNzR0WjAtLXJrbFpubW5mdEVVaHBqU1FKalV0ZmVraTV0d2xJdzAyZ19yX191TFVmVEdZNFFZWkNya1QtZVVLVF84cEs4clNPUmpNaW9nLUdkaEhJUlRsWENGNTRKWTV4SnR4TGx3UDFXV0U5TnVNc3hoSGJOOEhFTnAyV19KMUF5dlNUNVlSc3MzQ3QwQWpNVWc?oc=5</li>
+</ul>
+<hr />
+<h3 id="24-amd-官网更新2026-11-17行业领先-tco效率与-ai-能力">24. AMD 官网更新（2026-11-17）：行业领先 TCO、效率与 AI 能力</h3>
+<p><strong>话题简介：</strong> AMD 官网于 2026-11-17 更新，强调&quot;行业领先的 TCO、效率和先进 AI 能力，提供企业级性能&quot;。这是 AMD 面向企业市场的最新定位声明。</p>
+<p><strong>详细内容：</strong></p>
+<ul>
+<li>AMD 官网（amd.com/en.html）2026-11-17 更新。</li>
+<li>核心信息：行业领先 TCO（总拥有成本）、效率、先进 AI 能力。</li>
+<li>面向企业市场，强调性能与成本效益平衡。</li>
+</ul>
+<p><strong>来源：</strong></p>
+<ul>
+<li>AMD 官网：https://www.amd.com/en.html （2026-11-17 更新）</li>
+</ul>
+<hr />
+<h2 id="附数据速览表">附：数据速览表</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>数值</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q3 2026 营收</td>
+<td>$13.4B（+45% YoY）</td>
+<td>Yahoo Finance / 24/7 Wall St</td>
+</tr>
+<tr>
+<td>Q3 2026 EPS</td>
+<td>$2.09（超预期 $1.94）</td>
+<td>Yahoo Finance</td>
+</tr>
+<tr>
+<td>Data Center 营收</td>
+<td>$8.5B（+97% YoY，占 64%）</td>
+<td>Yahoo Finance</td>
+</tr>
+<tr>
+<td>Gaming 营收</td>
+<td>-40% YoY</td>
+<td>24/7 Wall St</td>
+</tr>
+<tr>
+<td>Q4 指引</td>
+<td>~$17B（±3%），毛利率 ~55%</td>
+<td>Yahoo Finance</td>
+</tr>
+<tr>
+<td>2027 营收预期</td>
+<td>$95.9B（+80%+）</td>
+<td>24/7 Wall St / Lisa Su</td>
+</tr>
+<tr>
+<td>分析师平均目标价</td>
+<td>$657.74（~45% 上行）</td>
+<td>24/7 Wall St</td>
+</tr>
+<tr>
+<td>多头目标价</td>
+<td>$725</td>
+<td>24/7 Wall St</td>
+</tr>
+<tr>
+<td>Simply Wall St 公允价值</td>
+<td>$907.32（55% 被低估）</td>
+<td>Yahoo Finance / Simply Wall St</td>
+</tr>
+<tr>
+<td>当前 P/E</td>
+<td>~87x（vs 行业 33.4x）</td>
+<td>Yahoo Finance / Investing.com</td>
+</tr>
+<tr>
+<td>YTD 涨幅</td>
+<td>+81.69% ~ +111.74%</td>
+<td>Yahoo Finance / 24/7 Wall St</td>
+</tr>
+<tr>
+<td>52 周区间</td>
+<td>$188.22 ~ $658.52</td>
+<td>24/7 Wall St</td>
+</tr>
+<tr>
+<td>Meta Instinct 容量</td>
+<td>最多 6 GW</td>
+<td>24/7 Wall St</td>
+</tr>
+<tr>
+<td>Anthropic MI450 容量</td>
+<td>最多 2 GW</td>
+<td>24/7 Wall St</td>
+</tr>
+<tr>
+<td>MI455X 内存</td>
+<td>432 GB HBM4（12 堆栈）</td>
+<td>Shattered / AMD</td>
+</tr>
+<tr>
+<td>Helios 机架 FP8</td>
+<td>最高 1.4 exaFLOPS</td>
+<td>Shattered / AMD</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="附来源可信度说明">附：来源可信度说明</h2>
+<ul>
+<li><strong>高可信度（直接访问成功）：</strong> Yahoo Finance、24/7 Wall St、Shattered、AMD 官网、Simply Wall St。</li>
+<li><strong>中可信度（Google News 跳转，部分 429 限流）：</strong> Investing.com、MarketBeat、LiteFinance、StockInvest.us、CASRAI、varindia、Gasgoo、openPR.com、Techzine Global、ERP Today、Demokratis.co.id、Limapagi。</li>
+<li><strong>注意：</strong> Google News 跳转链接（<code>news.google.com/rss/...</code>）在抓取时遇到 429 限流，部分条目仅基于搜索摘要撰写，未能验证全文。建议通过搜索引擎直接访问原始 URL 核实细节。</li>
+</ul>
+</div><div class="pager"><a href="2026_11_29T09_48_46Z_weekly_news_amd.html">← Older<br><small>AMD (Advanced Micro Devices) 本周新闻 digest — 2026-11-22 ~ 2026-11-29</small></a></div></div></main>
+<footer class="wrap">Built 2026-11-30 04:11 PST from <code>32_01_outputs</code> ·
+generated by LLM batch runs — verify before acting on anything here.</footer>
+</body></html>
